@@ -1,0 +1,47 @@
+name = input('what is your name >> ')
+print('Hello ' + name)
+print('you see two doors, door 1 and door 2. Which one do you choose?')
+option1 = input()
+if option1 == 'door 1':
+    print('You walk into a dark room. BANG! The door slams closed behind you. You hear heavy breathing in the corner of the room. What do you do?')
+    print('Attack or Scream for help')
+    option1_1 = input()
+    if option1_1 == 'attack':
+        print('You attack the figure in the corner of the room. He uses your own momentum against you. He grabs your legs and slams you against the wall until you are dead')
+        print('GAME OVER')
+    if option1_1 == 'scream':
+        print('You scream for help. The thing in the room speaks: "There is no escape. I have    been here for longer than you have been     alive. Living off of the moss on the ground  ." You scout out the room, and find a string. You pull on the string, it is the lights. The lights turn on and there is one feature about him that startles you. He has no eyes. You jump back in fright. He says "The Cultists took them out, my eyes i mean ." Just as he says this there is a loud BANG, BANG, BANG on the closed door. "Its them" he says. Get out of here. Now."')
+       print('you are looking around and you find a vent  that you could crawl through, or you could help the man fight')
+        option1_2 = input()
+        if option1_2 == 'vent':
+            print('You ask the man to boost you up to the vent and he agrees. He boosts you up to the vent, then you crawl through. You come up to a split in the vent.')
+            print('do you go left or right')
+            option1_2_1 = input()
+            if option1_2_1 == 'left':
+                print('You go left, and come up to an opening in the bottom of the vent. You look through, and it is the treasur room!!! You grab as much as you can and use your shirt as a bag. You escape through the vents with your new fortune')
+                print('YOU WIN')
+                print(name + ', your name will forever go down in history')
+            if option1_2_1 == 'right':
+                print('You go right, and come up to an opening in the bottom of the vent. You hear the cultists saying what is that noise coming from the vent. One of the cultists climb up into the vents, then sees you and captures you')
+                print('GAME OVER')
+        if option1_2 == 'fight':
+            print('You and the man fight the cultists,   but there are too many of them. You two  work as an amazing team you take a few  of them out together. But the cultists  have backup, you two are screwed')
+            print('GAME OVER')
+if option1 == 'door 2':
+    print('You walk into what looks like the lobby of a  hotel. You see an elevator, and a nice looking  couch')
+    print('do you sit on the couch, or go through the elevator')
+    option2_2 = input()
+    if option2_2 == ('couch'):
+        print('You sit on the couch. You fall asleep. When you wake up you are cuffed in a prison cell')
+        print('GAME OVER')
+    if option2_2 == ('elevator'):
+        print('You go down the elevator, and you arrive in a room filled with cultists. It seems to be a weapon room, there are weapons near the door')
+        print('You can take the weapon and fight or you can take some of the treasure and run, and climb up the ladder into what looks like a manhole')
+        option2_2_2 = input()
+        if option2_2_2 == ('fight'):
+            print('You take the weapon that is sitting next to the elevator. You try to fight all of the cultists, but there are just too many of them. You have been surrounded, you try to fight back, but you get captured')
+            print('GAME OVER')
+        if option2_2_2 == ('run'):
+            print('You make a run for the exit. You get your hands on the ladder, but there are about 20 cultists grabing at your legs. You barely escape their lair. You sell the treasure to a museum and you are rich')
+            print('YOU WIN')
+            print(name + ', your name will forever go down in history')
